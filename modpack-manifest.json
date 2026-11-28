@@ -39,6 +39,12 @@
                      "url":  "https://cdn.modrinth.com/data/T8bvmqVZ/versions/g9Lmjjc5/bits_n_bobs-2.3.5.jar?mr_download_reason=standalone"
                  },
                  {
+                     "filename":  "cc-tweaked-1.20.1-forge-1.115.1.jar",
+                     "size":  3073327,
+                     "sha256":  "21d84f2d7052a9acce9c8108c792db7961f3182d0add78617bc94752b0f93185",
+                     "url":  "https://cdn.modrinth.com/data/gu7yAYhd/versions/GYnSPc0b/cc-tweaked-1.20.1-forge-1.115.1.jar?mr_download_reason=standalone"
+                 },
+                 {
                      "filename":  "clockwork-neoforge-1.21.1-1.1.4.jar",
                      "size":  2270954,
                      "sha256":  "e23698bf604d58d6f868b94c5b559bb43bfa7fb69e159dc38a47a7eafa497647",
