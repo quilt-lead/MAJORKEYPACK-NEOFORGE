@@ -39,6 +39,12 @@
                      "url":  "https://cdn.modrinth.com/data/T8bvmqVZ/versions/g9Lmjjc5/bits_n_bobs-2.3.5.jar?mr_download_reason=standalone"
                  },
                  {
+                     "filename":  "cabletrack-1.0.0.jar",
+                     "size":  22868,
+                     "sha256":  "b33caad3033c8f2cd253eefad0ede7083c8af156325af2ab3b10bbbfcbaed2d1",
+                     "url":  ""
+                 },
+                 {
                      "filename":  "cc-tweaked-1.21.1-forge-1.115.1.jar",
                      "size":  3092195,
                      "sha256":  "c650d7b25565d87b0ed4c9b1a8ac696237babde48064c61ee1f118f0c65fc6e4",
