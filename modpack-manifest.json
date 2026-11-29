@@ -333,6 +333,12 @@
                      "url":  "https://cdn.modrinth.com/data/ZTwCjE7O/versions/8SJdnoXS/linearbearing-1.3.5.jar?mr_download_reason=standalone\u0026mr_game_version=1.21.1\u0026mr_loader=neoforge"
                  },
                  {
+                     "filename":  "linearbearingsfix-1.0.3 (1).jar",
+                     "size":  28688,
+                     "sha256":  "04afaaaf62951fc4cccfbb4468572fea2a876a6b5e872a6c60545d171fb21976",
+                     "url":  "https://cdn.modrinth.com/data/xLxyRluH/versions/MQ6XuOMQ/linearbearingsfix-1.0.3.jar?mr_download_reason=standalone\u0026mr_game_version=1.21.1\u0026mr_loader=neoforge"
+                 },
+                 {
                      "filename":  "lithostitched-1.6.0-neoforge-1.21.1.jar",
                      "size":  787739,
                      "sha256":  "14827b86cfba6d8bf34dcae7e60c1c8e5080441659f517c045d3e388b827277c",
