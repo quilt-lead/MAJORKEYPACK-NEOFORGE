@@ -213,6 +213,12 @@
                      "url":  "https://mediafilez.forgecdn.net/files/8765/184/FarmersDelight-1.21.1-1.3.4.jar"
                  },
                  {
+                     "filename":  "fluidlogistics-1.3.3-mc1.21.1.jar",
+                     "size":  2843195,
+                     "sha256":  "1cb9fc1f26466549b71a4249b7dc0f254ab7cb03c45a1091f48d69f8ab1d8459",
+                     "url":  "https://cdn.modrinth.com/data/g4AWLVIr/versions/OrnAMJBN/fluidlogistics-1.3.3-mc1.21.1.jar?mr_download_reason=standalone\u0026mr_game_version=1.21.1\u0026mr_loader=neoforge"
+                 },
+                 {
                      "filename":  "geckolib-neoforge-1.21.1-4.9.2.jar",
                      "size":  630584,
                      "sha256":  "5e548466af9ab6aca7a91a7c7d4dc0dc8bc385e22958aed5da0e7bebd0fa3fba",
