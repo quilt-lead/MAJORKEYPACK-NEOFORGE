@@ -3,6 +3,12 @@
     "loader":  "NeoForge",
     "mods":  [
                  {
+                     "filename":  "additionalrecipes-1.7.0.jar",
+                     "size":  8340,
+                     "sha256":  "9dae22cd875742e021b123c0c467a492ca43493965a3ff85b4fc0ffe10bf9c48",
+                     "url":  "https://mediafilez.forgecdn.net/files/9875/173/additionalrecipes-1.7.0.jar"
+                 },
+                 {
                      "filename":  "aether-1.21.1-1.5.10-neoforge.jar",
                      "size":  40223909,
                      "sha256":  "b19386301560a017a458e9790a7b59999e270f93010def0b61e7cbe4c8630dbf",
@@ -115,6 +121,12 @@
                      "size":  1048120,
                      "sha256":  "f2b5c106241d5d9b0b33ab41ff1f6d145b92038e7ffde3d9b07b37639f065445",
                      "url":  "https://cdn.modrinth.com/data/dzb1a5WV/versions/G8QQJPtF/CreateDragonsPlus-1.11.8b.jar?mr_download_reason=standalone\u0026mr_game_version=1.21.1\u0026mr_loader=neoforge"
+                 },
+                 {
+                     "filename":  "createliquidfuel-3.0.0-1.21.1.jar",
+                     "size":  21815,
+                     "sha256":  "e1851b34916270a7b400b6a123df34f90f5b525f3c7d7b1a50d4f6dd870bc103",
+                     "url":  "https://mediafilez.forgecdn.net/files/8812/977/createliquidfuel-3.0.0-1.21.1.jar"
                  },
                  {
                      "filename":  "createprism-1.2.2.jar",
